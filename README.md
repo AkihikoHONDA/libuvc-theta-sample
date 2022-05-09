@@ -75,6 +75,8 @@ NVMEDIA: Reading vendor.tegra.display-size : status: 6
 NvMMLiteBlockCreate : Block : BlockType = 261 
 ```
 
+![OpenCV](readme_assets/opencv.png)
+
 Check video resolution.
 
 ```
