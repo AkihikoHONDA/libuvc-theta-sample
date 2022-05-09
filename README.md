@@ -9,7 +9,18 @@ Decode and display sample using gstreamer. You may need gstreamer1.0 develpment 
 
 To display RICOH THETA cameras connected to device.
 
+With THETA X
+
+```text
+./gst_viewer -l
+No : Product            : Serial    
+ 0 : RICOH THETA X      : YR14010001
+
 ```
+
+With THETA Z1 in live streaming mode.
+
+```text
 $ ./gst_viewer -l
 No : Product            : Serial    
  0 : RICOH THETA Z1     : 10010104  
@@ -53,6 +64,7 @@ Driver Info (not using libv4l2):
 ```
 
 start gst_loopback
+You must have v4l2loopback installed
 
 ```
 $ ./gst_loopback 
@@ -112,3 +124,23 @@ ioctl: VIDIOC_ENUM_FMT
 		Size: Discrete 1920x960
 			Interval: Discrete 0.033s (30.000 fps)
 ```
+## Troubleshooting
+
+Verify camera has live icon.
+
+![live icon](readme_assets/live_icon.png)
+
+Verify that lsusb sees camera with correct device number.
+
+![theta x device](readme_assets/lsusb.png)
+
+Output of make.
+
+![make output](readme_assets/make_run.png)
+
+### loopback
+
+Verify that v4l2loopback is loaded into the kernel.
+
+![lsmod](readme_assets/loopback.png)
+
