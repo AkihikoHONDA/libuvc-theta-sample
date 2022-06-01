@@ -4,6 +4,43 @@ See this site for more information on usage.
 
 https://theta360.guide/special/linuxstreaming/
 
+
+## prerequisites
+
+You must install a patched version of libuvc.
+Get and install [libuvc-theta](https://github.com/ricohapi/libuvc-theta)
+
+To install libuvc-theta on Ubuntu 20.04, you need libusb-1.0-0-dev and optionally libusb-1.0-0-dev
+
+libuvc will install in `/usr/local/lib/`
+
+```text
+-- Installing: /usr/local/lib/libuvc.so.0.0.6
+-- Installing: /usr/local/lib/libuvc.so.0
+-- Installing: /usr/local/lib/libuvc.so
+-- Installing: /usr/local/include/libuvc/libuvc.h
+-- Installing: /usr/local/include/libuvc/libuvc_config.h
+-- Installing: /usr/local/lib/libuvc.a
+```
+
+After you install `libuvc-theta`, you should run ldconfig.
+
+```
+sudo /sbin/ldconfig
+```
+
+ldconfig normally runs when you reboot your computer.
+
+## gstreamer
+
+I'm still figuring out what is needed to install gstreamer.  The following command will install everything.
+
+```
+sudo apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools gstreamer1.0-x gstreamer1.0-alsa gstreamer1.0-gl gstreamer1.0-gtk3 gstreamer1.0-qt5 gstreamer1.0-pulseaudio libgstreamer-plugins-base1.0-dev
+```
+
+
+
 ## gst/gst_viewer
 Decode and display sample using gstreamer. You may need gstreamer1.0 develpment packages to build and run.
 
