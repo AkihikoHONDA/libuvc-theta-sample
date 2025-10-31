@@ -1,3 +1,11 @@
+> **Fork notice (2025-10)**  
+> This is a fork of:
+> - Official: https://github.com/ricohapi/libuvc-theta-sample  
+> - Upstream fork: https://github.com/codetricity/libuvc-theta-sample  
+>
+> **Purpose:** add CLI-selectable device/format and stabilize live playback for RICOH THETA V/Z1 on Ubuntu 20.04 (GStreamer 1.x).  
+> **License:** Apache-2.0 (see `LICENSE` or `LICENSE.txt`). Original notices are preserved.
+
 # libuvc-theta-sample
 
 See this site for more information on usage.
